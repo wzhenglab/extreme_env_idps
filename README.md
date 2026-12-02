@@ -1,4 +1,6 @@
-This folder contains the data tables that accompany the manuscript "Environmental optima leave distinct signatures in microbial proteome organization"
+This folder contains the data tables that accompany the manuscript 
+
+# "Environmental optima leave distinct signatures in microbial proteome organization"
 
 | File | Content | Manuscript item |
 |---|---|---|
