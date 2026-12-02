@@ -1,6 +1,6 @@
 This folder contains the data tables that accompany the manuscript "Environmental optima leave distinct signatures in microbial proteome organization"
 
-| File | Content | Manuscript item (numbering of the submitted version) |
+| File | Content | Manuscript item |
 |---|---|---|
 | `Metadata.xlsx` | Curated growth characteristics and metadata of the 111 genomes. Sheet `analysis_metadata` is the main table; the other sheets give group counts, classification rules, column definitions and the evidence for each optimum. | Environmental optima dataset|
 | `Descriptors.xlsx` | One row per genome: identifiers, domain, phylum, the four optima (with a flag for optima inferred from cultivation conditions or environment), GC content, and the 74 sequence-biophysical descriptors used in the analysis. | Analysis input |
