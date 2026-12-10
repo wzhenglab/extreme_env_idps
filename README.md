@@ -16,7 +16,7 @@ This folder contains the data tables and scripts that accompany the manuscript
 Short, self-contained Python scripts that run directly on the tables in this folder. Install the packages in `scripts/requirements.txt` and run. 
 
 | Script | Content |
-|---|---|---|
+|---|---|
 | `01_predict_optima.py` | Predicts the four optima from the 74 descriptors with ExtraTrees. |
 | `02_descriptor_groups.py` | R squared of the whole-protein descriptors and the gain when the IDR or location groups are added. |
 | `03_backward_prediction.py` | Predicts genome and proteome properties from the four optima. |
