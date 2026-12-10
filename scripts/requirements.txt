@@ -1,0 +1,7 @@
+python>=3.12
+numpy
+pandas
+scipy
+scikit-learn==1.9.*
+joblib
+openpyxl
